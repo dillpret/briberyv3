@@ -1,0 +1,11 @@
+Bribery Game artwork
+
+Copyright (C) Erin Pretorius. All rights reserved.
+
+The artwork created by Erin Pretorius for Bribery Game is not covered by the
+GNU General Public License in LICENSE. It may be redistributed only as an
+unmodified file bundled with this project, with this notice and the artist
+credit kept intact. No permission is granted to modify, adapt, extract, or use
+the artwork separately from this project, or to claim authorship of it.
+
+For any other use, ask Erin Pretorius for permission.
